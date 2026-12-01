@@ -249,7 +249,7 @@ jobs:
         # first-party actions above stay on their major tag: GitHub owns them
         # and they see no secret. Dependabot (github-actions ecosystem) keeps
         # this SHA current and rewrites the version comment alongside it.
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v7.0.0
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage/lcov.info
